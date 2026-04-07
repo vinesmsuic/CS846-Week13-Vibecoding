@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 style="text-align: center;">{{ user.username }}'s Profile</h2>
+<p style="text-align: center;"><strong>Bio:</strong> {{ user.bio }}</p>
+
+<h3>Posts</h3>
+<ul style="list-style: none; padding: 0;">
+    {% for post in posts %}
+    <li style="margin-bottom: 1rem; padding: 1rem; border: 1px solid #ccc; border-radius: 8px;">
+        {{ post.content }}<br>
+        <small>{{ post.timestamp }}</small>
+    </li>
+    {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Register</h2>
+<form method="POST" style="max-width: 400px; margin: auto;">
+    <label for="username">Username:</label>
+    <input type="text" name="username" id="username" placeholder="Choose a username" required>
+
+    <label for="password">Password:</label>
+    <input type="password" name="password" id="password" placeholder="Choose a password" required>
+
+    <label for="bio">Bio:</label>
+    <textarea name="bio" id="bio" maxlength="160" placeholder="Tell us about yourself"></textarea>
+
+    <button type="submit">Register</button>
+</form>
+{% for message in get_flashed_messages(with_categories=true) %}
+<p class="{{ message[0] }}" style="text-align: center;">{{ message[1] }}</p>
+{% endfor %}
+{% endblock %}
