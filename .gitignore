@@ -8,53 +8,25 @@ __pycache__/
 # Distribution / packaging
 .Python
 env/
-.venv/
 build/
 dist/
 *.egg-info/
 *.egg
 
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
+# Virtual environment
+.venv/
 
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-.hypothesis/
+# Flask specific
+instance/
+*.db
 
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# pyenv
-.python-version
-
-# Environments
-.env
-.env.*
-.venv
-venv/
-ENV/
-
-# IDEs
-.idea/
-.vscode/
-*.sublime-project
-*.sublime-workspace
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
+# Pytest
+.cache/
 
 # Logs
 *.log
-*.out
-*.err
+
+# IDE specific
+.vscode/
+.idea/
+*.sublime-workspace
